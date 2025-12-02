@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #8e8b8b;
+  color: #000;
+}
+
+header {
+  background-color: #111;
+  color: white;
+  padding: 10px 20px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+}
+
+header h1 {
+  margin: 0;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: right;
+  margin-top: 40px;
+}
+
+.windows {
+  width: 80%;
+  max-width: 800px;
+}
+
+.version {
+  margin-bottom: 40px;
+  border: 2px solid black;
+  padding: 20px;
+  background-color: #b0aeae;
+  border-radius: 8px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+.version h2 {
+  color: #d90000; /* Rojo para el nombre */
+  border: 2px solid red;
+  display: inline-block;
+  padding: 5px 10px;
+  background-color: #f9f9f9;
+  border-radius: 5px;
+}
+
+.version p {
+  border: 2px solid black;
+  padding: 10px;
+  background-color: white;
+  border-radius: 5px;
+  margin-top: 10px;
+}
